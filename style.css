@@ -1,0 +1,188 @@
+.Inicio {
+    background-color: #0B4F9F;
+    color: #F8FAFC;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    width: 64px;
+    height: 32px;
+    font-size: 14px;
+}
+
+.Sobre {
+    background-color: #0B4F9F;
+    color: #F8FAFC;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    width: 64px;
+    height: 32px;
+    font-size: 14px;
+}
+
+.Fundo {
+    background-color: #0F172A;
+    margin: 0;
+}
+
+.div1 {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+}
+
+.div2 {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.div2 img {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.card {
+    background-color: #1E293B;
+    width: 400px;
+    padding: 20px;
+    margin: 30px auto;
+    border-radius: 12px;
+    border: 1px solid #D4AF37;
+}
+
+.card h2 {
+    color: #FFD700;
+    text-align: center;
+    font-size: 22px;
+}
+
+.card p {
+    color: #D4AF37;
+    font-size: 15px;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+.personagens {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.personagens div {
+    width: 220px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #1E293B;
+    transition: transform 0.2s;
+}
+
+.personagens div:hover {
+    transform: translateY(-5px);
+}
+
+.personagens img {
+    width: 100px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.personagens p {
+    color: #CBD5E1;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.Gelo {
+    border: 1px solid #38BDF8;
+}
+
+.Gelo h3 {
+    color: #38BDF8;
+}
+
+.Eletricidade {
+    border: 1px solid #F87171;
+}
+
+.Eletricidade h3 {
+    color: #F87171;
+}
+
+.Veneno {
+    border: 1px solid #4ADE80;
+}
+
+.Veneno h3 {
+    color: #4ADE80;
+}
+
+.Fogo {
+    border: 1px solid #FB923C;
+}
+
+.Fogo h3 {
+    color: #FB923C;
+}
+
+.hero {
+    text-align: center;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.hero img {
+    width: 320px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    color: #FFD700;
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.hero p {
+    color: #CBD5E1;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.destaques {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.card-info {
+    background-color: #1E293B;
+    border: 1px solid #D4AF37;
+    border-radius: 12px;
+    width: 240px;
+    padding: 20px;
+    text-align: center;
+}
+
+.card-info h3 {
+    color: #FFD700;
+    margin-top: 0;
+}
+
+.card-info p {
+    color: #CBD5E1;
+    font-size: 14px;
+    line-height: 1.5;
+}
